@@ -1,8 +1,8 @@
 This wiki is used to demonstrate Dobie (skills annotation) component installation and example usage.
 
 ### Docker Installation
-+ `docker build -t qualichain/dobie:v1.1.0 .`
-+ `docker run --rm -it -p 9006:9006 --name dobie qualichain/dobie:v1.1.0`
++ `sudo docker build -t qualichain/dobie:v1.1.0 .`
++ `sudo docker run --rm -it -p 9006:9006 --name dobie qualichain/dobie:v1.1.0`
 
 ### Example Usage
 

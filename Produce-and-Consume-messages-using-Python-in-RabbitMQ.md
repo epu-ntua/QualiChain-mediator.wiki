@@ -1,0 +1,1 @@
+This wiki demonstrates how to send and receive messages using Python 3x and Pika Python library. Also you must have installed Rabbit MQ, to install RabbitMQ visit this [link](https://github.com/epu-ntua/QualiChain-mediator/wiki/Install-RabbitMQ-using-docker-&-docker-compose)

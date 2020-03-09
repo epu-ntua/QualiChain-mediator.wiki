@@ -56,4 +56,6 @@ python consumer.py
 
 5. Run producer script
 
-
+```python
+python producer.py
+```

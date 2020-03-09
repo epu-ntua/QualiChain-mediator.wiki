@@ -48,3 +48,12 @@ print(" [x] Sent 'Hello World!'")
 connection.close()
 ```
 
+4. Run consumer script
+
+```bash
+python consumer.py
+```
+
+5. Run producer script
+
+

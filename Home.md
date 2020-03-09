@@ -1,5 +1,6 @@
 Welcome to the QualiChain-mediator wiki!
-
-+ [Dobie Installation and Usage](https://github.com/epu-ntua/QualiChain-mediator/wiki/Install-Dobie)
-+ [RabbitMQ in 5 MIN](https://www.youtube.com/watch?v=deG25y_r6OY)
-+ [RabbitMQ Tutorial](https://www.rabbitmq.com/tutorials/tutorial-three-python.html)
++ Dobie
+  - [Dobie Installation and Usage](https://github.com/epu-ntua/QualiChain-mediator/wiki/Install-Dobie)
++ RabbitMQ
+  - [RabbitMQ in 5 MIN](https://www.youtube.com/watch?v=deG25y_r6OY)
+  - [RabbitMQ Tutorial](https://www.rabbitmq.com/tutorials/tutorial-three-python.html)

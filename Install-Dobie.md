@@ -1,8 +1,14 @@
 This wiki is used to demonstrate Dobie (skills annotation) component installation and example usage.
 
 ### Docker Installation
+1. Create Docker Network for Dobie
+
+`sudo docker network create --subnet=172.18.0.0/24 dobie-network`
+
+2. Build Dobie Image and run container
+
 + `sudo docker build -t qualichain/dobie:v1.1.0 .`
-+ `sudo docker run --rm -it -p 9006:9006 --name dobie qualichain/dobie:v1.1.0`
++ `sudo docker run --rm -it -p 9006:9006 --name dobie --net dobie-network--ip 172.18.0.22 qualichain/dobie:v1.1.0`
 
 ### Example Usage
 
